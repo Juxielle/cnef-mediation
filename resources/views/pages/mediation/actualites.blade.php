@@ -13,9 +13,6 @@
     <a href="{{ route('mediation.presentation') }}" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.25)">
       ← Présentation
     </a>
-    <a href="{{ route('mediation.activites') }}#saisine" class="btn-or">
-      Saisir le Médiateur
-    </a>
   </div>
 </section>
 

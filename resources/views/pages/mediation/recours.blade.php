@@ -172,7 +172,7 @@
           <span style="font-size:11px;color:var(--txt3);font-weight:600">En mains propres</span>
         </div>
         <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin-bottom:10px">
-          Dépôt direct au Secrétariat CNEF
+          Dépôt direct au Secrétariat MF
         </h3>
         <p style="font-size:13px;color:var(--txt2);line-height:1.65;margin-bottom:14px">
           Déposez physiquement votre dossier complet contre récépissé daté et numéroté aux guichets d'accueil du Secrétariat Général du CNEF :

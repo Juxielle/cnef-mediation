@@ -5,12 +5,19 @@
 
 @section('content')
 {{-- Galerie du portail de la médiation --}}
-@php($carouselPhotos = ['mediation-imag.jpeg', 'image1.jpeg', 'image2.jpeg', 'image3.jpeg'])
+@php($carouselPhotos = [
+    ['file' => 'MF1.jpg', 'width' => 1280, 'height' => 720],
+    ['file' => 'MF2.jpg', 'width' => 3364, 'height' => 1889],
+    ['file' => 'MF3.png', 'width' => 1672, 'height' => 941],
+    ['file' => 'MF4.png', 'width' => 1672, 'height' => 941],
+    ['file' => 'MF5.png', 'width' => 1672, 'height' => 941],
+    ['file' => 'mediation-financiere-au-gabon.png', 'width' => 1536, 'height' => 1024],
+])
 <section class="med-gallery" aria-label="Galerie photos du CNEF Gabon" aria-roledescription="carrousel" tabindex="0">
   <div class="med-gallery-slides" aria-live="off">
     @foreach ($carouselPhotos as $photo)
       <div class="med-gallery-slide {{ $loop->first ? 'is-active' : '' }}" role="group" aria-roledescription="diapositive" aria-label="{{ $loop->iteration }} sur {{ $loop->count }}" aria-hidden="{{ $loop->first ? 'false' : 'true' }}">
-        <img src="{{ asset('assets/images/mediation-carousel/'.$photo) }}" alt="Photo de groupe des participants devant un bâtiment — vue {{ $loop->iteration }}" width="{{ $loop->first ? 1080 : 1280 }}" height="{{ $loop->first ? 720 : 853 }}" loading="{{ $loop->first ? 'eager' : 'lazy' }}" @if ($loop->first) fetchpriority="high" @endif>
+        <img src="{{ asset('assets/images/mediation-carousel/'.$photo['file']) }}" alt="" width="{{ $photo['width'] }}" height="{{ $photo['height'] }}" loading="{{ $loop->first ? 'eager' : 'lazy' }}" @if ($loop->first) fetchpriority="high" @endif>
       </div>
     @endforeach
   </div>

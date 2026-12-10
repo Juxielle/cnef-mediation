@@ -38,14 +38,14 @@
     Le mécanisme de médiation financière a été mis en place pour garantir aux usagers gabonais un accès simple, rapide et gratuit à une justice amiable de proximité.
   </p>
 
-  {{-- a. Fondement Institutionnel --}}
+  {{-- a. Fondement Juridique --}}
   <div style="background:var(--gris);border:1px solid var(--brd);border-radius:var(--rl);padding:32px;margin-bottom:36px">
     <div style="display:flex;align-items:center;gap:10px;margin-bottom:12px">
       <span style="font-size:12px;font-weight:700;color:var(--vert);background:var(--vert-c);padding:4px 10px;border-radius:6px;text-transform:uppercase;letter-spacing:.06em">
         Point a
       </span>
       <h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;color:var(--txt);margin:0">
-        Fondement Institutionnel &amp; Cadre Juridique
+        Fondement Juridique
       </h3>
     </div>
     <p style="font-size:14px;color:var(--txt2);line-height:1.75;margin-bottom:20px">
@@ -79,50 +79,11 @@
     </div>
   </div>
 
-  {{-- b. Missions & c. Objectifs --}}
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:36px" class="contact-grid">
-    {{-- b. Missions --}}
-    <div style="background:#fff;border:1.5px solid var(--vert-c);border-radius:var(--rl);padding:28px">
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
-        <span style="font-size:11.5px;font-weight:700;color:var(--vert);background:var(--vert-c);padding:3px 9px;border-radius:6px;text-transform:uppercase">
-          Point b
-        </span>
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin:0">
-          Missions du Dispositif
-        </h3>
-      </div>
-      <ul style="padding-left:18px;font-size:13.5px;color:var(--txt2);line-height:1.75;display:flex;flex-direction:column;gap:10px;margin:0">
-        <li><strong>Règlement amiable :</strong> Favoriser la conciliation et la résolution non juridictionnelle des différends opposant usagers et institutions assujetties.</li>
-        <li><strong>Protection active des usagers :</strong> Assurer le respect des droits des consommateurs de services financiers et l'équité des relations contractuelles.</li>
-        <li><strong>Éducation &amp; Confiance :</strong> Renforcer la transparence du système financier gabonais et la confiance du grand public dans les acteurs bancaires, de microfinance et d'assurance.</li>
-        <li><strong>Recommandations structurelles :</strong> Formuler des préconisations d'amélioration des pratiques professionnelles et suggérer des évolutions réglementaires aux autorités de tutelle.</li>
-      </ul>
-    </div>
-
-    {{-- c. Objectifs --}}
-    <div style="background:#fff;border:1.5px solid var(--or-p);border-radius:var(--rl);padding:28px">
-      <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
-        <span style="font-size:11.5px;font-weight:700;color:var(--or-d);background:var(--or-p);padding:3px 9px;border-radius:6px;text-transform:uppercase">
-          Point c
-        </span>
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin:0">
-          Objectifs Stratégiques
-        </h3>
-      </div>
-      <ul style="padding-left:18px;font-size:13.5px;color:var(--txt2);line-height:1.75;display:flex;flex-direction:column;gap:10px;margin:0">
-        <li><strong>Déjudiciarisation :</strong> Prévenir l'encombrement des tribunaux civils et commerciaux en réglant les litiges par accord transactionnel sans frais de justice.</li>
-        <li><strong>Célérité :</strong> Traiter chaque requête dans un délai strict de <strong>90 jours maximum</strong> après examen de recevabilité sous 5 jours ouvrés.</li>
-        <li><strong>Accessibilité &amp; Gratuité :</strong> Ouvrir le recours sans aucune barrière financière pour les personnes physiques consommatrices.</li>
-        <li><strong>Équité :</strong> Rétablir l'équilibre des forces entre le client particulier et la structure financière par une instruction neutre et contradictoire.</li>
-      </ul>
-    </div>
-  </div>
-
-  {{-- d. Périmètre d'intervention --}}
+  {{-- b. Périmètre d'intervention --}}
   <div style="background:var(--gris);border:1px solid var(--brd);border-radius:var(--rl);padding:32px;margin-bottom:36px">
     <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
       <span style="font-size:11.5px;font-weight:700;color:var(--vert);background:var(--vert-c);padding:3px 9px;border-radius:6px;text-transform:uppercase">
-        Point d
+        Point b
       </span>
       <h3 style="font-family:'Space Grotesk',sans-serif;font-size:20px;font-weight:600;color:var(--txt);margin:0">
         Périmètre d'intervention
@@ -162,6 +123,67 @@
           <li>Refus d'octroi de crédit (décision relevant de la politique de risque de la banque).</li>
         </ul>
       </div>
+    </div>
+    <div style="background:#fff;border:1px solid var(--brd);border-radius:var(--rl);padding:30px;margin-top:20px">
+      <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin-bottom:12px">
+        Organisation par Branche de Compétence
+      </h3>
+      <p style="font-size:13.5px;color:var(--txt2);line-height:1.7;margin-bottom:16px">
+        Le dispositif prévoit la désignation d'un médiateur titulaire et d'un suppléant pour chacune des 3 branches d'activité financière au Gabon :
+      </p>
+      <div style="display:flex;flex-direction:column;gap:10px">
+        <div style="padding:10px 14px;background:var(--gris);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:13px;font-weight:600;color:var(--txt)">Branche 1 : Crédit, Microfinance &amp; Paiement</span>
+          <span style="font-size:11px;color:var(--vert);font-weight:700">1 Titulaire + 1 Suppléant</span>
+        </div>
+        <div style="padding:10px 14px;background:var(--gris);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:13px;font-weight:600;color:var(--txt)">Branche 2 : Compagnies d'Assurance</span>
+          <span style="font-size:11px;color:var(--bleu);font-weight:700">1 Titulaire + 1 Suppléant</span>
+        </div>
+        <div style="padding:10px 14px;background:var(--gris);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:13px;font-weight:600;color:var(--txt)">Branche 3 : Intermédiaires de Marché</span>
+          <span style="font-size:11px;color:var(--or-d);font-weight:700">1 Titulaire + 1 Suppléant</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  {{-- c. Missions & d. Objectifs --}}
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-bottom:36px" class="contact-grid">
+    {{-- c. Missions --}}
+    <div style="background:#fff;border:1.5px solid var(--vert-c);border-radius:var(--rl);padding:28px">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+        <span style="font-size:11.5px;font-weight:700;color:var(--vert);background:var(--vert-c);padding:3px 9px;border-radius:6px;text-transform:uppercase">
+          Point c
+        </span>
+        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin:0">
+          Missions du Dispositif
+        </h3>
+      </div>
+      <ul style="padding-left:18px;font-size:13.5px;color:var(--txt2);line-height:1.75;display:flex;flex-direction:column;gap:10px;margin:0">
+        <li><strong>Règlement amiable :</strong> Favoriser la conciliation et la résolution non juridictionnelle des différends opposant usagers et institutions assujetties.</li>
+        <li><strong>Protection active des usagers :</strong> Assurer le respect des droits des consommateurs de services financiers et l'équité des relations contractuelles.</li>
+        <li><strong>Éducation &amp; Confiance :</strong> Renforcer la transparence du système financier gabonais et la confiance du grand public dans les acteurs bancaires, de microfinance et d'assurance.</li>
+        <li><strong>Recommandations structurelles :</strong> Formuler des préconisations d'amélioration des pratiques professionnelles et suggérer des évolutions réglementaires aux autorités de tutelle.</li>
+      </ul>
+    </div>
+
+    {{-- d. Objectifs --}}
+    <div style="background:#fff;border:1.5px solid var(--or-p);border-radius:var(--rl);padding:28px">
+      <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px">
+        <span style="font-size:11.5px;font-weight:700;color:var(--or-d);background:var(--or-p);padding:3px 9px;border-radius:6px;text-transform:uppercase">
+          Point d
+        </span>
+        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin:0">
+          Objectifs Stratégiques
+        </h3>
+      </div>
+      <ul style="padding-left:18px;font-size:13.5px;color:var(--txt2);line-height:1.75;display:flex;flex-direction:column;gap:10px;margin:0">
+        <li><strong>Déjudiciarisation :</strong> Prévenir l'encombrement des tribunaux civils et commerciaux en réglant les litiges par accord transactionnel sans frais de justice.</li>
+        <li><strong>Célérité :</strong> Traiter chaque requête dans un délai strict de <strong>90 jours maximum</strong> après examen de recevabilité sous 5 jours ouvrés.</li>
+        <li><strong>Accessibilité &amp; Gratuité :</strong> Ouvrir le recours sans aucune barrière financière pour les personnes physiques consommatrices.</li>
+        <li><strong>Équité :</strong> Rétablir l'équilibre des forces entre le client particulier et la structure financière par une instruction neutre et contradictoire.</li>
+      </ul>
     </div>
   </div>
 
@@ -250,28 +272,7 @@
         </div>
       </div>
 
-      <div style="background:#fff;border:1px solid var(--brd);border-radius:var(--rl);padding:30px">
-        <h3 style="font-family:'Space Grotesk',sans-serif;font-size:18px;font-weight:600;color:var(--txt);margin-bottom:12px">
-          Organisation par Branche de Compétence
-        </h3>
-        <p style="font-size:13.5px;color:var(--txt2);line-height:1.7;margin-bottom:16px">
-          Le dispositif prévoit la désignation d'un médiateur titulaire et d'un suppléant pour chacune des 3 branches d'activité financière au Gabon :
-        </p>
-        <div style="display:flex;flex-direction:column;gap:10px">
-          <div style="padding:10px 14px;background:var(--gris);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
-            <span style="font-size:13px;font-weight:600;color:var(--txt)">Branche 1 : Crédit, Microfinance &amp; Paiement</span>
-            <span style="font-size:11px;color:var(--vert);font-weight:700">1 Titulaire + 1 Suppléant</span>
-          </div>
-          <div style="padding:10px 14px;background:var(--gris);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
-            <span style="font-size:13px;font-weight:600;color:var(--txt)">Branche 2 : Compagnies d'Assurance</span>
-            <span style="font-size:11px;color:var(--bleu);font-weight:700">1 Titulaire + 1 Suppléant</span>
-          </div>
-          <div style="padding:10px 14px;background:var(--gris);border-radius:8px;display:flex;justify-content:space-between;align-items:center">
-            <span style="font-size:13px;font-weight:600;color:var(--txt)">Branche 3 : Intermédiaires de Marché</span>
-            <span style="font-size:11px;color:var(--or-d);font-weight:700">1 Titulaire + 1 Suppléant</span>
-          </div>
-        </div>
-      </div>
+
     </div>
 
     <div>

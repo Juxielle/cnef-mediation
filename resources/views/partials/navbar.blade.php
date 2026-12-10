@@ -42,20 +42,17 @@
         <a class="nav-dd-item {{ request()->routeIs('mediation.recours') ? 'active' : '' }}" href="{{ route('mediation.recours') }}">
           Recours à la médiation (Vue générale)
         </a>
-        <a class="nav-dd-item" href="{{ route('mediation.recours') }}#saisine-info">
-          1. Saisine du Médiateur
-        </a>
         <a class="nav-dd-item" href="{{ route('mediation.recours') }}#voies-saisine">
-          2. Voies de saisine
+          1. Voies de saisine
         </a>
         <a class="nav-dd-item" href="{{ route('mediation.recours') }}#formulaire">
-          3. Demande de médiation (En ligne)
+          2. Demande de médiation (En ligne)
         </a>
         <a class="nav-dd-item {{ request()->routeIs('mediation.suivi*') ? 'active' : '' }}" href="{{ route('mediation.suivi') }}">
-          4. Suivi des demandes
+          3. Suivi des demandes
         </a>
         <a class="nav-dd-item" href="{{ route('mediation.recours') }}#faq">
-          5. Foire aux questions (FAQ)
+          4. Foire aux questions (FAQ)
         </a>
       </div>
     </div>
