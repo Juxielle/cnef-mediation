@@ -21,7 +21,7 @@
     <a href="#regulateurs" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)">
       Autorités de Régulation
     </a>
-    <a href="{{ route('mediation.recours') }}#formulaire" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)">
+    <a href="{{ route('mediation.recours.demande') }}" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)">
       Déposer une saisine →
     </a>
   </div>

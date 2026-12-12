@@ -37,6 +37,9 @@ Route::name('mediation.')->group(function () {
 
     // B.3 - RECOURS À LA MÉDIATION (Saisine, Voies, Formulaire en ligne, FAQ)
     Route::get('/recours-a-la-mediation', [MediationController::class, 'recours'])->name('recours');
+    Route::get('/recours-a-la-mediation/voies-de-saisine', [MediationController::class, 'voiesSaisine'])->name('recours.voies');
+    Route::get('/recours-a-la-mediation/demande-en-ligne', [MediationController::class, 'demandeMediation'])->name('recours.demande');
+    Route::get('/recours-a-la-mediation/faq', [MediationController::class, 'faqRecours'])->name('recours.faq');
 
     // B.4 - ÉTABLISSEMENTS ADHÉRENTS
     Route::get('/etablissements-adherents', [MediationController::class, 'adherents'])->name('adherents');

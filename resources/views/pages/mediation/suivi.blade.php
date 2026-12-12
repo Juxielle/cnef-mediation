@@ -5,6 +5,10 @@
 @endphp
 
 @section('content')
+@php
+  $confirmationReference = empty($reference) ? session('dossier_reference') : null;
+@endphp
+@unless($confirmationReference)
 {{-- HERO SUIVI --}}
 <section class="sec agrement-track-hero" style="background:var(--vert-f);padding:52px 5vw">
   <div class="stag light">Espace Usager & Demandeur</div>
@@ -14,9 +18,11 @@
   </p>
 </section>
 
+@endunless
+
 <section class="sec agrement-track-page" style="padding:40px 5vw 70px;background:#F8FAFC">
   {{-- ENCART SUCCÈS IMMÉDIAT SUITE À SAISINE --}}
-  @if(session('dossier_cree') || session('dossier_reference'))
+  @if($confirmationReference)
     <div class="dossier-confirm" style="max-width:850px;margin:0 auto 36px;background:#ECFDF5;border:1.5px solid #10B981;border-radius:14px;padding:32px 28px;text-align:center;box-shadow:0 10px 25px rgba(16,185,129,0.12)">
       <div style="width:52px;height:52px;background:#10B981;color:#fff;border-radius:50%;display:grid;place-items:center;margin:0 auto 14px">
         <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
@@ -29,12 +35,12 @@
       <div style="background:#fff;border:2px dashed #059669;border-radius:10px;padding:16px 24px;display:inline-block;margin:6px 0 16px">
         <div style="font-size:11px;font-weight:700;color:#64748B;letter-spacing:0.08em;text-transform:uppercase;margin-bottom:4px">Votre Code Confidentiel de Suivi</div>
         <div class="dossier-reference" id="dossier-ref-code" style="font-size:24px;color:#0A2518;font-weight:800;letter-spacing:0.06em;font-family:monospace">
-          {{ session('dossier_reference', $reference ?? '') }}
+          {{ $confirmationReference }}
         </div>
       </div>
 
       <div style="display:flex;justify-content:center;gap:10px;flex-wrap:wrap">
-        <button type="button" onclick="navigator.clipboard.writeText('{{ session('dossier_reference', $reference ?? '') }}'); this.textContent = 'Code copié !'; setTimeout(() => this.textContent = 'Copier mon code', 2500);" class="abtn abtn-ghost abtn-sm" style="background:#fff;border:1px solid #CBD5E1;color:#0F172A;font-weight:600;padding:8px 16px;border-radius:8px;cursor:pointer">
+        <button type="button" onclick="navigator.clipboard.writeText('{{ $confirmationReference }}'); this.textContent = 'Code copié !'; setTimeout(() => this.textContent = 'Copier mon code', 2500);" class="abtn abtn-ghost abtn-sm" style="background:#fff;border:1px solid #CBD5E1;color:#0F172A;font-weight:600;padding:8px 16px;border-radius:8px;cursor:pointer">
           Copier mon code
         </button>
       </div>
@@ -43,7 +49,7 @@
         Conservez précieusement ce code : il vous sera systématiquement demandé pour consulter l'instruction de votre réclamation.
       </p>
     </div>
-  @endif
+  @else
 
   <div class="track-layout" style="max-width:1100px;margin:0 auto">
     {{-- CARTE PRINCIPALE : RECHERCHE ET RÉSULTAT --}}
@@ -205,5 +211,6 @@
       </small>
     </aside>
   </div>
+  @endif
 </section>
 @endsection

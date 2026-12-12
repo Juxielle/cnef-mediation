@@ -11,6 +11,7 @@
     ['file' => 'MF3.png', 'width' => 1672, 'height' => 941],
     ['file' => 'MF4.png', 'width' => 1672, 'height' => 941],
     ['file' => 'MF5.png', 'width' => 1672, 'height' => 941],
+    ['file' => 'MF6.jpeg', 'width' => 1600, 'height' => 900],
     ['file' => 'mediation-financiere-au-gabon.png', 'width' => 1536, 'height' => 1024],
 ])
 <section class="med-gallery" aria-label="Galerie photos du CNEF Gabon" aria-roledescription="carrousel" tabindex="0">
@@ -26,7 +27,7 @@
     <h1>Un différend financier ?<br><span>Trouvons une solution amiable.</span></h1>
     <p>Un service indépendant, gratuit et confidentiel pour vous accompagner dans le règlement de vos litiges avec les établissements financiers.</p>
     <div class="med-gallery-actions">
-      <a href="{{ route('mediation.recours') }}#formulaire" class="btn-or">Saisir le Médiateur <span aria-hidden="true">→</span></a>
+      <a href="{{ route('mediation.recours.demande') }}" class="btn-or">Saisir le Médiateur <span aria-hidden="true">→</span></a>
       <a href="{{ route('mediation.suivi') }}" class="btn-ghost">Suivre mon dossier</a>
     </div>
     <ul class="med-gallery-guarantees" aria-label="Les garanties de la médiation">
@@ -81,7 +82,7 @@
 
   {{-- Cartes d'action rapide --}}
   <div class="med-action-cards">
-    <a href="{{ route('mediation.recours') }}#formulaire" class="med-act-card" style="border-color:rgba(232,163,23,.5);background:rgba(232,163,23,.1)">
+    <a href="{{ route('mediation.recours.demande') }}" class="med-act-card" style="border-color:rgba(232,163,23,.5);background:rgba(232,163,23,.1)">
       <div>
         <div class="med-act-icon">
           <svg viewBox="0 0 24 24"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
@@ -282,7 +283,7 @@
       </p>
     </div>
     <div style="display:flex;gap:12px;flex-wrap:wrap">
-      <a href="{{ route('mediation.recours') }}#formulaire" class="btn-or">
+      <a href="{{ route('mediation.recours.demande') }}" class="btn-or">
         Saisir le Médiateur
       </a>
       <a href="{{ route('mediation.contacts') }}" class="btn-ghost" style="color:#fff;border-color:rgba(255,255,255,.3)">

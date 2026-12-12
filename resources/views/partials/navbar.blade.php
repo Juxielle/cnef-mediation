@@ -42,16 +42,16 @@
         <a class="nav-dd-item {{ request()->routeIs('mediation.recours') ? 'active' : '' }}" href="{{ route('mediation.recours') }}">
           Recours à la médiation (Vue générale)
         </a>
-        <a class="nav-dd-item" href="{{ route('mediation.recours') }}#voies-saisine">
+        <a class="nav-dd-item {{ request()->routeIs('mediation.recours.voies') ? 'active' : '' }}" href="{{ route('mediation.recours.voies') }}">
           1. Voies de saisine
         </a>
-        <a class="nav-dd-item" href="{{ route('mediation.recours') }}#formulaire">
+        <a class="nav-dd-item {{ request()->routeIs('mediation.recours.demande') ? 'active' : '' }}" href="{{ route('mediation.recours.demande') }}">
           2. Demande de médiation (En ligne)
         </a>
         <a class="nav-dd-item {{ request()->routeIs('mediation.suivi*') ? 'active' : '' }}" href="{{ route('mediation.suivi') }}">
           3. Suivi des demandes
         </a>
-        <a class="nav-dd-item" href="{{ route('mediation.recours') }}#faq">
+        <a class="nav-dd-item {{ request()->routeIs('mediation.recours.faq') ? 'active' : '' }}" href="{{ route('mediation.recours.faq') }}">
           4. Foire aux questions (FAQ)
         </a>
       </div>
@@ -82,7 +82,7 @@
     <span class="nav-sep"></span>
 
     {{-- CTA saisine rapide --}}
-    <a class="nav-btn nav-cta" href="{{ route('mediation.recours') }}#formulaire">
+    <a class="nav-btn nav-cta" href="{{ route('mediation.recours.demande') }}">
       Saisir le Médiateur
     </a>
 

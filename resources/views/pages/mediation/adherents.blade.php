@@ -124,7 +124,7 @@
 
                   <div style="margin-top:16px;padding-top:12px;border-top:1px solid var(--gris-m);display:flex;justify-content:space-between;align-items:center">
                     <span style="font-size:11px;color:var(--vert);font-weight:600">✓ Assujetti CNEF</span>
-                    <a href="{{ route('mediation.recours', ['etablissement' => $item->nom]) }}#formulaire" style="font-size:12px;font-weight:600;color:var(--vert);text-decoration:none">
+                    <a href="{{ route('mediation.recours.demande', ['etablissement' => $item->nom]) }}" style="font-size:12px;font-weight:600;color:var(--vert);text-decoration:none">
                       Saisir →
                     </a>
                   </div>

@@ -55,16 +55,33 @@ class MediationPortalTest extends TestCase
         $response->assertSee('Médiateur Financier');
     }
 
-    public function test_recours_page_renders_b3_recours_and_grouped_institutions(): void
+    public function test_recours_submenus_have_dedicated_pages(): void
     {
-        $response = $this->get('/recours-a-la-mediation');
+        $this->get('/recours-a-la-mediation')
+            ->assertOk()
+            ->assertSee(route('mediation.recours.voies'))
+            ->assertSee(route('mediation.recours.demande'))
+            ->assertSee(route('mediation.suivi'))
+            ->assertSee(route('mediation.recours.faq'))
+            ->assertDontSee('id="formulaire"', false)
+            ->assertDontSee('id="voies-saisine"', false)
+            ->assertDontSee('id="faq"', false);
 
-        $response->assertStatus(200);
-        $response->assertSee('Saisine du Médiateur');
-        $response->assertSee('Voies de saisine');
-        $response->assertSee('Formulaire');
-        $response->assertSee('BGFI Bank Gabon');
-        $response->assertSee('Foire aux questions');
+        $this->get(route('mediation.recours.voies'))
+            ->assertOk()
+            ->assertSee('Dépôt direct au Secrétariat MF')
+            ->assertSee(route('mediation.recours.demande'));
+
+        $this->get(route('mediation.recours.demande', ['etablissement' => 'BGFI Bank Gabon']))
+            ->assertOk()
+            ->assertSee('Demande de Médiation en Ligne')
+            ->assertSee('value="BGFI Bank Gabon" selected', false)
+            ->assertSee(route('mediation.saisine.store'));
+
+        $this->get(route('mediation.recours.faq'))
+            ->assertOk()
+            ->assertSee('Foire Aux Questions (FAQ)')
+            ->assertSee('id="faq-item-0"', false);
     }
 
     public function test_adherents_page_renders_b4_etablissements(): void
@@ -130,6 +147,13 @@ class MediationPortalTest extends TestCase
         $request = MediationRequest::where('email', 'jeanpierre.mba@example.ga')->first();
         $this->assertNotNull($request);
         $this->assertStringStartsWith('MF-', $request->reference);
+
+        $response->assertRedirect(route('mediation.suivi'));
+        $this->get($response->headers->get('Location'))
+            ->assertOk()
+            ->assertSee($request->reference)
+            ->assertDontSee('track-search-form', false)
+            ->assertDontSee('track-layout', false);
 
         // Suivi du dossier
         $suiviResponse = $this->get('/suivi?reference='.$request->reference);

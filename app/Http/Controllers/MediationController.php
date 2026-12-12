@@ -35,7 +35,7 @@ class MediationController extends Controller
         }
 
         if ($tab === 'saisine') {
-            return redirect()->route('mediation.recours', ['#formulaire']);
+            return redirect()->route('mediation.recours.demande');
         }
 
         if ($tab === 'stats') {
@@ -80,38 +80,28 @@ class MediationController extends Controller
         return view('pages.mediation.presentation', compact('branches', 'mediationKpis', 'textesNationaux'));
     }
 
-    /**
-     * B.3 - RECOURS A LA MEDIATION.
-     * Sous-rubriques :
-     * 1. Saisine du Médiateur (Qui ? Quand ? Quels litiges ? Comment ?)
-     * 2. Voies de Saisine (En ligne, courrier postal, dépôt physique)
-     * 3. Demande de Médiation (Formulaire en ligne)
-     * 4. Suivi des Demandes de Médiation
-     * 5. Foire aux questions (FAQ)
-     */
-    public function recours(Request $request): View
+    public function recours(): View
+    {
+        return view('pages.mediation.recours');
+    }
+
+    public function voiesSaisine(): View
+    {
+        return view('pages.mediation.voies-saisine');
+    }
+
+    public function demandeMediation(Request $request): View
     {
         $etablissements = $this->getEtablissements();
         $naturesLitige = $this->getNaturesLitige();
         $selectedEtablissement = trim($request->query('etablissement', ''));
-        $mediationKpis = MediationKpi::orderBy('ordre')->get();
-        $faqs = $this->getFaqs();
 
-        $reference = trim($request->query('reference', ''));
-        $dossier = null;
-        if ($reference !== '') {
-            $dossier = MediationRequestModel::where('reference', strtoupper($reference))->first();
-        }
+        return view('pages.mediation.demande-mediation', compact('etablissements', 'naturesLitige', 'selectedEtablissement'));
+    }
 
-        return view('pages.mediation.recours', compact(
-            'etablissements',
-            'naturesLitige',
-            'selectedEtablissement',
-            'mediationKpis',
-            'faqs',
-            'reference',
-            'dossier'
-        ));
+    public function faqRecours(): View
+    {
+        return view('pages.mediation.faq-recours', ['faqs' => $this->getFaqs()]);
     }
 
     /**
@@ -277,8 +267,7 @@ class MediationController extends Controller
             Log::warning('Échec envoi mail confirmation saisine médiation : '.$e->getMessage());
         }
 
-        return redirect()->route('mediation.suivi', ['reference' => $reference])
-            ->with('dossier_cree', true)
+        return redirect()->route('mediation.suivi')
             ->with('dossier_reference', $reference)
             ->with('success', "Votre saisine a été enregistrée avec succès. Votre code confidentiel de suivi est : {$reference}. Un e-mail de confirmation vous a été envoyé.");
     }
